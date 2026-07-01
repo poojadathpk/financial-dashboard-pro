@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Global Finance Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+    <div class="dashboard-container">
+        <aside class="sidebar">
+            <h2>FinTrack Pro</h2>
+            <nav>
+                <a href="#" class="active">Dashboard</a>
+              <a href="analytics.html">Analytics</a>
+                <a href="#">Wallets</a>
+                <a href="#">Settings</a>
+            </nav>
+        </aside>
+
+        <main class="main-content">
+            <header>
+                <h1>Financial Overview</h1>
+                <button class="btn-primary" id="addTransactionBtn">+ Add Transaction</button>
+            </header>
+
+            <section class="metrics-grid">
+                <div class="card">
+                    <h3>Total Balance</h3>
+                    <p class="amount">$14,250.00</p>
+                </div>
+                <div class="card income">
+                    <h3>Monthly Income</h3>
+                    <p class="amount">+$4,800.00</p>
+                </div>
+                <div class="card expenses">
+                    <h3>Monthly Expenses</h3>
+                    <p class="amount">-$1,250.00</p>
+                </div>
+            </section>
+
+            <section class="data-section">
+                <div class="chart-container">
+                    <h3>Expense Breakdown</h3>
+                    <canvas id="expenseChart"></canvas>
+                </div>
+                <div class="transactions-container">
+                    <h3>Recent Transactions</h3>
+                    <ul id="transactionList">
+                        <li><span>Freelance Client Payout</span> <span class="text-success">+$2,500.00</span></li>
+                        <li><span>AWS Cloud Hosting</span> <span class="text-danger">-$89.00</span></li>
+                        <li><span>Office Coworking Space</span> <span class="text-danger">-$300.00</span></li>
+                    </ul>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
